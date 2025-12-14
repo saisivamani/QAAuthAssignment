@@ -1,0 +1,11 @@
+TestCaseType,Name,Email,Password,ExpectedResult
+Valid User,Sai Kumar,sai.kumar@test.com,StrongPass123,Valid
+Valid User,Ravi Teja,ravi.teja@test.com,SecurePass456,Valid
+Duplicate Email,Duplicate User,sai.kumar@test.com,StrongPass123,Duplicate Email Error
+Invalid Email Format,Test User,testmail.com,StrongPass123,Invalid Email Error
+Invalid Email Format,Test User,user@,StrongPass123,Invalid Email Error
+Weak Password,Weak User,weak@test.com,pass123,Password Validation Error
+Special Characters,Spec!al User,special@test.com,StrongPass123,Name Validation Error
+Unicode Characters,测试用户,unicode@test.com,StrongPass123,Validation Error
+Leading Spaces,Space User, user@test.com ,StrongPass123,Trim Spaces or Validation Error
+Trailing Spaces,Space User,user@test.com ,StrongPass123,Trim Spaces or Validation Error
